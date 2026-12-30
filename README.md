@@ -42,6 +42,7 @@ my-useful-scripts/
 
 | Script | Language | Category | Description | Path |
 | :--- | :--- | :--- | :--- | :--- |
+| **CSV / JSON Converter** | Python 3 | Data Transformation | Converts CSV files and JSON arrays of records in either direction. Supports quoted fields, typed values and configurable JSON indentation. | [`scripts/python/data_converter.py`](scripts/python/data_converter.py) |
 | **Downloads Organizer** | Python 3 | File Management | Organizes files into categorized folders (`Documents`, `Images`, `Archives`, `Media`, `Executables`) by extension. Supports `--dry-run` and collision-safe renaming. | [`scripts/python/downloads_organizer.py`](scripts/python/downloads_organizer.py) |
 | **Image Compressor** | Python 3 | Media Optimization | Batch compresses images for the web with quality control, optional WebP conversion, and aspect-ratio resizing. | [`scripts/python/image_compressor.py`](scripts/python/image_compressor.py) |
 | **Batch File Renamer** | Python 3 | File Management | Batch renames files with prefixes, suffixes, date stamps, string replacement, and sequence numbering. Supports `--dry-run`. | [`scripts/python/file_renamer.py`](scripts/python/file_renamer.py) |
